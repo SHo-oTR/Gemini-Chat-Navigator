@@ -1,6 +1,6 @@
 # Gemini Konuşma Rehberi (Sağ Panel)
 
-Uzayan [Google Gemini](https://gemini.google.com/) konuşmalarında eski mesajları ve sohbet geçmişini kaybetmeden bulmayı, yıldızlamayı ve odaklanmayı sağlayan **Tampermonkey** kullanıcı betiği (`gemini-konusma-rehberi.user.js`).
+Uzayan [Google Gemini](https://gemini.google.com/) konuşmalarında eski mesajları ve sohbet geçmişini kaybetmeden bulmayı, yıldızlamayı ve odaklanmayı sağlayan **Tampermonkey** kullanıcı betiği (`Gemini-Chat-Navigator.js`).
 
 > **v2.4.0** · Bağımlılık yok (`@grant none`) · Türkçe arayüz · Otomatik Koyu / Açık tema · Trusted Types (CSP) uyumlu
 
